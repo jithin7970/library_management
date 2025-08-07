@@ -106,6 +106,3 @@ ISBN and user IDs must be unique.
 The system does not persist data after the program exits. You can extend it to save/load data if needed.
 
 Input validation is basic, so enter valid data as prompted.
-
-License
-This project is open for modification and personal use.
